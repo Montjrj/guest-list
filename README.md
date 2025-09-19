@@ -31,7 +31,7 @@ from the API.
 - The app fetches the list of guests from the API.
 - The app fetches details about the selected guest from the API.
 - `useEffect` is used to isolate data-fetching logic.
-- Data-fetching logic is extracted into custom hooks.
+- Data-fetching logic is extracted into separate functions.
 
 ## Submission
 
